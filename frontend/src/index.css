@@ -1,0 +1,59 @@
+/* Reset defaults to allow full screen */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #1a1a1a; /* Dark background matches your browser */
+  font-family: 'Inter', sans-serif;
+  overflow: hidden; /* Stop scrollbars */
+}
+
+/* The Input Bar Container */
+.controls-container {
+  position: absolute; /* Float on top of the graph */
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10; /* Ensure it's clickable */
+  background: rgba(40, 40, 40, 0.9);
+  padding: 15px 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  border: 1px solid #444;
+  display: flex;
+  gap: 10px;
+  backdrop-filter: blur(10px);
+}
+
+/* Input Fields */
+input {
+  background: #333;
+  border: 1px solid #555;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #646cff;
+}
+
+/* The Button */
+button {
+  background: #646cff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #535bf2;
+}

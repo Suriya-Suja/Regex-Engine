@@ -5,6 +5,7 @@ import com.suriya.regexengine.Dtos.VisualizeRequest;
 import com.suriya.regexengine.RegexEngine.*;
 import com.suriya.regexengine.Service.RegexService;
 import lombok.AllArgsConstructor;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
@@ -16,9 +17,10 @@ public class RegexController {
     private final RegexService regexService;
 
     @PostMapping("/visualize")
-    public GraphResponse visualize(@RequestBody VisualizeRequest request){
+    public ResponseEntity<GraphResponse> visualize(@RequestBody VisualizeRequest request){
 
-        return regexService.getGraphResponse(request);
+        return ResponseEntity.ok(regexService.getGraphResponse(request));
 
     }
 }
+
