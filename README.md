@@ -10,6 +10,8 @@ We use regex every day, but it often feels like a "black box." This project brid
 
 Instead of just returning a `true/false` match, this engine is built for **observability**. It doesn't just tell you *if* a string matches; it tracks *how* it matches. It captures the entire trace of the Epsilon NFA (Non-Deterministic Finite Automaton), recording every state transition and closure step-by-step, allowing the frontend to visualize the decision-making process in real-time.
 
+![Regex Engine Visualizer Demo](./assets/demo.png)
+
 ## ✨ Features
 
 * **Custom Parser:** Tokenizes input and handles operator precedence (Union `|`, Concatenation, Kleene Star `*`, and Grouping `()`).
