@@ -34,7 +34,7 @@ This project is structured as a monorepo and is fully containerized. You do not 
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/yourusername/RegexEngine.git](https://github.com/yourusername/RegexEngine.git)
+   git clone https://github.com/Suriya-Suja/Regex-Engine
    cd RegexEngine
    ```
 2. Build and spin up the containers:
